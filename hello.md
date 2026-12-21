@@ -67,14 +67,7 @@ git branch -d feature-login
 
 ## 7. Merge conflicts
 
-A conflict happens when Git cannot combine two changes. The file will contain markers:
-
-```text
-<<<<<<< HEAD
-your version
-=======
-incoming version
->>>>>>> feature-login
+A conflict happens when Git cannot combine two changes. The file will contain markers
 ```
 
 Edit the file to keep what you want, remove the markers, then run:
@@ -116,5 +109,5 @@ Never commit passwords or tokens.
 
 ```bash
 git remote add origin https://github.com/USERNAME/REPO-NAME.git
-git push -u origin HEAD
+git push -u origin HEAd // d must be capital
 ```
